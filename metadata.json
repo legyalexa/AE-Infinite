@@ -1,0 +1,6 @@
+{
+  "name": "AE Infinite",
+  "description": "AE Infinite — Adobe After Effects CEP & ScriptUI extension builder with 78+ Edit, Curves, Extra, Presets, Utils, and Sounds tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
